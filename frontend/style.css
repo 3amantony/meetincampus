@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+body{
+    font-family: Montserrat;
+    background-color: var(--paper);
+    color: var(--ink);
+}
+:root{
+    --paper: #ffffff;
+    --ink: #14294d;
+    --accent: #2052ab;
+    --button-text: #e5f0fc;
+}
+@media (prefers-color-scheme: dark){
+    :root {
+        --paper: #101827;
+        --ink: #eaf1fc;
+        --accent: #6d9eff;
+        --button-text: #1c2a40;
+    }
+}
+*{
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+header img{
+    width: 250px;
+    height: auto;
+}
+.header-buttons{
+    display: flex;
+    gap: 20px;
+}
+nav{
+    display: flex;
+    gap: 40px;
+}
+a{
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: bold;
+}
+.button-log{
+    color: var(--accent);
+    background-color: var(--paper);
+    height: 40px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: 1px solid var(--accent);
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+}
+.button-reg{
+    color: var(--button-text);
+    background-color: var(--accent);
+    height: 40px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+}
+.logo-dark{
+    display: none;
+}
+@media (prefers-color-scheme: dark){
+    .logo-light{
+        display: none;
+    }
+    .logo-dark{
+        display: block;
+    }
+}
