@@ -108,3 +108,40 @@ h1{
     font-family: inherit;
     font-size: 19px;
 }
+h2{
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 50px;
+    text-align: center;
+}
+.p2{
+    color: var(--accent);
+    font-family: inherit;
+    font-size: 19px;
+    text-align: center;
+}
+.func-cards{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    text-align: center;
+    font-size: 30px;
+}
+h3{
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 30px;
+    text-align: center;
+}
+.p3 {
+    color: var(--accent);
+    font-family: inherit;
+    font-size: 19px;
+    text-align: center;
+}
+.f-card {
+    background-color: var(--paper);
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+}
